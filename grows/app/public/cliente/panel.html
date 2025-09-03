@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrowsBot – Cliente Técnico</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="chat-grows">
+
+  <div class="layout">
+
+    <!-- Panel izquierdo -->
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="avatar.png" alt="GrowsBot" class="avatar-sidebar" />
+      </div>
+      <ul class="menu">
+        <li><button data-section="obras">Obras</button></li>
+        <li><button data-section="presupuesto">Presupuesto</button></li>
+        <li><button data-section="cuenta">Cuenta</button></li>
+      </ul>
+      <h1>Grows</h1>
+      <p class="sub">Cliente Técnico</p>
+      <div class="version">v1.0</div>
+
+    </aside>
+
+    <!-- Chat principal -->
+    <main class="chat-container">
+      <div id="chat-log" class="chat-log">
+        <div class="message bot">👋 Hola, soy GrowsBot. ¿En qué puedo ayudarte hoy?</div>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <input type="text" id="chat-input" placeholder="Escribí tu consulta..." autocomplete="off" />
+        <button type="submit">Enviar</button>
+      </form>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

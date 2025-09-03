@@ -1,0 +1,105 @@
+🧑‍💼 Modelo de Usuario: Cliente Técnico (MVP)
+
+🎯 Perfil del Usuario
+
+Tipo: Estudio de arquitectura, arquitecto/a, maestro mayor de obras o técnico en construcción.Objetivo principal: Delegar la ejecución de tareas específicas de obra a cuadrillas confiables, manteniendo el control técnico y administrativo del proyecto.
+
+🧩 Motivaciones y ventajas de usar Grows
+
+Obtener precios claros por tarea.
+
+Contratar mano de obra validada con reputación previa.
+
+Optimizar cronograma mediante tareas ya estandarizadas.
+
+Supervisión delegada pero trazable.
+
+Escalabilidad para múltiples obras.
+
+📱 Panel de Cliente Técnico — MVP
+
+📌 Secciones principales del panel:
+
+Dashboard general
+
+Obras activas / en preparación / finalizadas
+
+Botón "Agregar nueva obra"
+
+Notificaciones de progreso
+
+Agregar nueva obra
+
+Datos generales (nombre, ubicación, superficie, tipo de obra, fecha estimada de inicio)
+
+Tipo de obra: [ ] Nueva [ ] Ampliación o refacción
+
+↳ Si es obra nueva:→ Selección de elementos constructivos (paredes, techos, baños, etc.)→ Cada uno desglosa automáticamente las tareas necesarias
+
+↳ Si es ampliación/refacción:→ Selección directa de tareas con unidades estimadas (ej: pintura interior 20 m²)
+
+Mis obras
+
+Listado de obras activas con estado
+
+Opción de ver detalle por obra
+
+Acceso al diagrama de tareas y progreso
+
+Tareas y seguimiento
+
+Vista de tareas por obra
+
+Estado: preparación / en curso / finalizada
+
+Fotos de avance, checklist y validación final
+
+Supervisión y calidad
+
+Asignación automática o manual de supervisores
+
+Reportes técnicos con validación fotográfica
+
+Sistema de puntuación cualitativa
+
+⚙️ Flujo de carga y gestión de obra
+
+El cliente técnico carga una nueva obra
+
+Elige tipo de obra y elementos/tareas
+
+El sistema calcula tareas, tiempos y precios base
+
+Se publica para toma por socios constructores (con lógica de prioridad e historial)
+
+El cliente accede a panel de seguimiento
+
+El supervisor verifica avance y calidad
+
+El cliente visualiza progreso en tiempo real y cierra tareas finalizadas
+
+🔐 Acciones del cliente técnico (MVP)
+
+Crear obra
+
+Seleccionar tareas o elementos
+
+Visualizar tareas publicadas y asignadas
+
+Acceder a fotos y checklist de seguimiento
+
+Aprobar finalización de tareas
+
+Visualizar cronograma y estado de obra
+
+🛠️ Estado actual y a desarrollar
+
+Plantilla de carga de obra en definición
+
+Estructura de elementos → tareas automatizadas en progreso
+
+UI: prototipo en papel / maqueta inicial
+
+Backend: aún no implementado
+
+¿Próximos pasos?

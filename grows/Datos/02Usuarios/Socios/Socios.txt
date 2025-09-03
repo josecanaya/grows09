@@ -1,0 +1,93 @@
+👷 Perfil de Usuario: Socio Constructor (MVP)
+
+🎯 Perfil del Usuario
+
+Tipo: Albañil, oficial, medio oficial o ayudante; puede trabajar de forma individual o en cuadrilla.Objetivo principal: Acceder a tareas con precio definido, recibir pagos con seguridad y construir una reputación dentro del sistema.
+
+🧩 Motivaciones y ventajas de usar Grows
+
+Acceso a bolsa de trabajo diaria
+
+Tareas con precio cerrado y pago asegurado
+
+Evaluación técnica objetiva (supervisión + puntaje)
+
+Progresión de nivel (sistema de puntos por horas trabajadas)
+
+Panel con calendario, ganancias, historial y ranking
+
+📱 Panel de Socio Constructor — MVP
+
+📌 Secciones principales del panel:
+
+Inicio / Estado actual
+
+Tareas en curso / disponibles
+
+Ranking actual, puntos acumulados
+
+Notificaciones de aceptación / rechazo / pago
+
+Oportunidades
+
+Lista de tareas disponibles para aceptar
+
+Filtro por ubicación, categoría y precio
+
+Prioridad si tiene historial en esa obra o cuadrilla
+
+Calendario de trabajo
+
+Vista semanal y quincenal
+
+Tareas agendadas con horarios estimados
+
+Botón de confirmar asistencia o pedir reemplazo
+
+Ganancias y pagos
+
+Total por tarea y acumulado
+
+Próximo cobro disponible
+
+Historial de pagos
+
+Mi progreso
+
+Nivel actual (Hierro, Bronce, Plata, Oro, Palatino)
+
+Horas hombre acumuladas por fase
+
+Multiplicador por nivel y fase
+
+Conducta y reputación
+
+Puntaje cualitativo del supervisor
+
+Estrellas promedio
+
+Historial de desempeño
+
+🔄 Lógica de puntuación y ascenso
+
+Cada tarea acredita "horas hombre"
+
+Cada fase (estructura, obra gris, terminación) tiene su propio conteo
+
+Niveles: Hierro → Bronce → Plata → Oro → Palatino
+
+Multiplicadores por nivel y tipo de tarea influyen en la ganancia final
+
+Supervisores califican también conducta y cumplimiento
+
+🔐 Acciones del socio constructor (MVP)
+
+Tomar tarea publicada (si cumple condiciones)
+
+Ver calendario y confirmar asistencia
+
+Ver historial y pagos
+
+Subir fotos si se solicita
+
+Revisar su progreso en el sistema

@@ -1,0 +1,175 @@
+/* Variables de color Grows */
+:root {
+  --color-primario: #1B263B;
+  --color-secundario: #f5f7fa;
+  --color-acento: #f4e27e;
+  --color-claro: #eaf0f6;
+  --color-oscuro: #10161a;
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-secundario);
+  color: var(--color-primario);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Layout principal */
+.layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Sidebar izquierdo */
+.sidebar {
+  width: 220px;
+  background-color: var(--color-primario);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 12px;
+}
+
+.sidebar .logo {
+  margin-bottom: 20px;
+}
+
+.avatar-sidebar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid var(--color-acento);
+  margin-bottom: 12px;
+}
+
+.sidebar h1 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.sidebar .sub {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.sidebar .version {
+  margin-top: auto;
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* Contenedor del chat */
+.chat-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-secundario);
+  padding: 24px;
+}
+
+/* Log del chat */
+.chat-log {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Mensajes */
+.message {
+  max-width: 70%;
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-size: 15px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.message.bot {
+  background-color: var(--color-claro);
+  align-self: flex-start;
+  color: var(--color-primario);
+}
+
+.message.user {
+  background-color: var(--color-acento);
+  align-self: flex-end;
+  color: var(--color-oscuro);
+}
+
+/* Formulario de entrada */
+.chat-form {
+  display: flex;
+  border-top: 1px solid var(--color-claro);
+  padding-top: 12px;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--color-claro);
+  font-size: 14px;
+  background-color: rgb(239, 243, 219);
+}
+
+.chat-form button {
+  margin-left: 10px;
+  padding: 12px 20px;
+  background-color: var(--color-acento);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--color-oscuro);
+  transition: background-color 0.2s ease-in-out;
+}
+
+.chat-form button:hover {
+  background-color: #e4d463;
+}
+/* Botones del panel izquierdo (sidebar) */
+.sidebar .menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar .menu li {
+  margin-bottom: 0.7rem;
+}
+
+.sidebar .menu button {
+  width: 100%;
+  padding: 0.7rem 1.2rem;
+  background-color: var(--color-primario);
+  color: var(--color-secundario);
+  border: none;
+  border-radius: 0.4rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+  text-align: left;
+  outline: none;
+  box-shadow: 0 1px 4px rgba(27,38,59,0.05);
+}
+
+.sidebar .menu button:hover,
+.sidebar .menu button:focus {
+  background-color: var(--color-acento);
+  color: var(--color-primario);
+  transform: translateX(4px) scale(1.03);
+}

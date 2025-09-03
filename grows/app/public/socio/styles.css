@@ -1,0 +1,461 @@
+/* === VARIABLES DE COLOR === */
+:root {
+  --color-primario: #1B263B;
+  --color-secundario: #f5f7fa;
+  --color-acento: #f4e27e;
+  --color-claro: #eaf0f6;
+  --color-oscuro: #10161a;
+  --color-hover: #e0bf5e;
+}
+
+/* === RESET Y BASE === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Helvetica, sans-serif;
+  background: var(--color-claro);
+  color: var(--color-oscuro);
+  display: flex;
+  height: 100vh;
+
+    flex-direction: row; /* para que sea fila */
+    width: 100vw;        /* ocupar todo el ancho */
+    overflow-x: hidden;  /* evitar scroll horizontal si hay */
+ 
+}
+#panel {
+  display: flex;
+  flex-grow: 1;
+  height: 100vh; /* para que ocupe toda la altura */
+  overflow: hidden;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+  width: 260px;
+  background-color: var(--color-primario);
+  color: var(--color-secundario);
+  padding: 20px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.avatar {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.avatar img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--color-acento);
+}
+
+.avatar h2 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: var(--color-secundario);
+}
+
+.rating {
+  color: var(--color-acento);
+  font-size: 18px;
+}
+
+/* === MENÚ === */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu button {
+  width: 100%;
+  padding: 10px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 16px;
+  color: var(--color-secundario);
+  cursor: pointer;
+  transition: background 0.3s;
+  border-radius: 5px;
+}
+
+.menu button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu button.activo {
+  background-color: var(--color-acento);
+  color: var(--color-primario);
+  font-weight: bold;
+}
+
+/* === MAIN === */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-secundario);
+}
+
+/* === NAV SUPERIOR === */
+.nav {
+  background: var(--color-primario);
+  color: var(--color-secundario);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-bottom: 1px solid var(--color-claro);
+  height: 80px;
+}
+
+.botones {
+  display: flex;
+  gap: 1rem;
+  position: absolute;
+  right: 2rem;
+}
+
+.boton-estado,
+.boton-pausa {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--color-acento);
+  color: var(--color-primario);
+  transition: background-color 0.3s;
+}
+
+.boton-pausa {
+  background-color: #e2ecf5;
+  color: var(--color-primario);
+}
+
+.boton-estado:hover,
+.boton-pausa:hover {
+  background-color: var(--color-hover);
+}
+
+.boton-estado.desconectado {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.boton-estado.desconectado:hover {
+  background-color: #c0392b;
+}
+
+.info-central {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.info-central.hidden {
+  display: none;
+}
+.oculto {
+  display: none;
+}
+/* === VISOR DINÁMICO === */
+#visor-dinamico {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+#visor-dinamico.calendars {
+  flex-direction: row;
+  gap: 20px;
+  overflow-x: auto;
+}
+
+/* === CALENDARIO === */
+.calendario {
+  width: 300px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 10px;
+  text-align: center;
+}
+
+.calendario h3 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+  text-transform: capitalize;
+  color: var(--color-primario);
+}
+
+.calendario table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.calendario th,
+.calendario td {
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.calendario td.vacio {
+  background-color: #f0f0f0;
+  color: #aaa;
+}
+
+.calendario td.hoy {
+  background-color: var(--color-acento);
+  color: var(--color-primario);
+  font-weight: bold;
+  border-radius: 4px;
+}
+.card-oportunidad {
+  background: #f9fafb;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.card-oportunidad:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.card-oportunidad h4 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.card-oportunidad p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.botones {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.botones button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.aceptar {
+  background-color: #4caf50;
+  color: white;
+}
+
+.rechazar {
+  background-color: #f44336;
+  color: white;
+}
+
+.cerrar-tarjeta {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* === FOOTER === */
+footer {
+  background: var(--color-claro);
+  padding: 2rem;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-top: 1px solid #ccc;
+}
+
+.oportunidades, .graficas {
+  flex: 1;
+  min-width: 250px;
+}
+
+.oportunidades h3, .graficas h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--color-primario);
+}
+
+.oportunidades ul {
+  padding-left: 1rem;
+  list-style: disc;
+}
+
+.graficas canvas {
+  background: white;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+}
+
+/* === UTILIDADES === */
+.oculto {
+  display: none;
+}
+
+.descanso {
+  background-color: #cceeff !important;
+}
+#login-screen {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: var(--color-secundario);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  z-index: 100;
+}
+
+#login-screen input {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  width: 300px;
+  max-width: 90%;
+}
+
+.card-tarea-activa {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 16px 20px;
+  margin: 20px 0;
+}
+
+.card-tarea-activa h4 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.card-tarea-activa ul.checklist {
+  list-style: none;
+  padding: 0;
+}
+
+.card-tarea-activa ul.checklist li {
+  margin-bottom: 6px;
+}
+
+.galeria {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.finalizar-tarea {
+  margin-top: 20px;
+  padding: 10px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal {
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex; justify-content: center; align-items: center;
+}
+
+.modal-contenido {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.cerrar {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.oculto {
+  display: none;
+}
+
+.boton-secundario {
+  background-color: #eaeaea;
+  border: none;
+  padding: 8px 12px;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.miembros-cuadrilla .miembro {
+  background-color: #fff;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid #2196f3;
+}
+
+.miembros-cuadrilla button {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input#nuevoNombre, select#nivelNuevo {
+  margin-top: 6px;
+  margin-right: 4px;
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}

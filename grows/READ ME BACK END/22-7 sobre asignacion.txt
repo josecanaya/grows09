@@ -1,0 +1,80 @@
+🛠️ README – Backend App de Construcción (Tipo Uber)
+📌 Objetivo General
+Sistema backend para coordinar tareas de construcción entre clientes y socios constructores.
+Permite que los clientes soliciten tareas, se calcule el presupuesto, y se publique la oportunidad para que los socios disponibles la acepten.
+
+🧱 Estructura del Sistema
+🗂️ Tablas principales
+tareas_estandar
+Contiene todas las tareas posibles con sus parámetros técnicos y precios base.
+
+propuestas_tareas
+Registra cada pedido personalizado que hace un cliente. Incluye ubicación, dimensiones, precio estimado, etc.
+Es visible para los socios durante un período determinado.
+
+tareas_asignadas
+Se genera automáticamente cuando un socio acepta una propuesta. Permite el seguimiento de la ejecución.
+
+clientes
+Datos de los usuarios que solicitan tareas.
+
+socios_constructores
+Datos de los socios habilitados a tomar tareas, su especialidad, zona, reputación, etc.
+
+seguimiento_tarea (opcional)
+Permite registrar evidencia, avances por etapa y control de calidad.
+
+calificaciones_trabajo
+Permite al cliente calificar a los socios. Se usa para priorizar oportunidades futuras.
+
+🔄 Lógica de Visibilidad de Tareas (Tipo Uber)
+Cuando una propuesta es confirmada por el cliente, se muestra a los socios por etapas:
+
+Tiempo desde publicación	¿Quién puede verla?
+0 a 8 hs	Socios activos en la obra (por código de obra)
+8 a 12 hs	Socios con historial favorable con ese cliente
+12 a 24 hs	Todos los socios habilitados y disponibles
+Después de 24 hs	Se reinicia visibilidad (si el cliente confirma), con +10–15%
+
+🔐 Criterios de Historial Favorable
+Un socio tiene historial favorable con un cliente si:
+
+Tiene al menos 2 trabajos previos con ese cliente.
+
+Su promedio de calificación es mayor o igual a 4.
+
+No tiene reclamos activos asociados.
+
+Esto se usa para priorizar socios en la segunda ventana (8–12 hs).
+
+✅ Flujo General de una Tarea
+Cliente solicita una tarea → el backend consulta tareas_estandar.
+
+Se calcula presupuesto y se crea una propuesta_tarea.
+
+El cliente confirma → comienza el ciclo de visibilidad.
+
+Si un socio acepta:
+
+Se genera automáticamente una entrada en tareas_asignadas.
+
+La propuesta original se elimina o se marca como no disponible.
+
+La tarea entra en ejecución y seguimiento.
+
+Al finalizar, se califica y se actualiza historial.
+
+📌 Consideraciones Técnicas
+Prioridad de visibilidad se basa en zonas, historial y tiempo.
+
+Estado de las tareas se gestiona por campo estado (pendiente, enviada, aceptada, en curso, finalizada, etc.).
+
+El sistema debe poder:
+
+Registrar evidencia de avance.
+
+Calcular penalizaciones o recargos por tareas no tomadas.
+
+Permitir re-publicar una tarea con aumento luego de 24 hs.
+
+

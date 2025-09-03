@@ -1,0 +1,89 @@
+🧑‍🔧 Perfil de Usuario: Supervisor (MVP)
+🎯 Perfil del Usuario
+Tipo: Profesional de la construcción con experiencia en obra (puede ser maestro mayor de obras, arquitecto/a, capataz o técnico con trayectoria).
+Objetivo principal: Controlar el cumplimiento técnico y conductual de las tareas realizadas por los socios constructores. Garantizar calidad y seguridad.
+
+📌 El supervisor puede tener una cuadrilla fija de confianza y participar en la toma de tareas con ellos.
+
+🧩 Motivaciones y ventajas de usar Grows
+Trabajo técnico sin tareas físicas pesadas
+
+Participación en múltiples obras a la vez
+
+Posibilidad de formar una cuadrilla estable
+
+Reconocimiento dentro del sistema por desempeño
+
+Panel con agenda clara y reportes automatizados
+
+📱 Panel de Supervisor — MVP
+📌 Secciones principales del panel:
+Agenda de obras
+
+Tareas asignadas por día y semana
+
+Alertas de tareas que requieren verificación
+
+Botón para confirmar visita o dejar comentario
+
+Checklists de supervisión
+
+Etapa 1: Replanteo y condiciones previas
+
+Etapa 2: Verificación de higiene y seguridad
+
+Etapa 3: Control de calidad y cierre de tarea
+
+Cada etapa se valida mediante checklist + fotos
+
+Reportes técnicos
+
+Generación automática de informe por tarea
+
+Incluye firma digital y timestamp
+
+Opción de aprobación o rechazo con motivos
+
+Evaluación de conducta
+
+Puntuar comportamiento del socio constructor
+
+Cargar estrellas, observaciones, advertencias
+
+Mi equipo (si tiene cuadrilla fija)
+
+Ver estado de los integrantes
+
+Tareas tomadas en conjunto
+
+Progreso y reputación del equipo
+
+🔄 Lógica de acción del Supervisor
+Recibe asignación automática o manual para supervisar tareas
+
+Debe presentarse en obra al momento correspondiente
+
+Verifica avances en tres etapas:
+
+Preparación: se cargan condiciones iniciales
+
+Avance: seguimiento visual y técnico
+
+Cierre: aprobación o rechazo
+
+Carga checklists y fotos, firma informes
+
+Califica comportamiento y cumplimiento de socios
+
+Si tiene cuadrilla, puede postular tareas con ella
+
+🔐 Acciones del supervisor (MVP)
+Visualizar agenda y tareas a supervisar
+
+Cargar datos de avance y fotos
+
+Aprobar o rechazar tareas con informe
+
+Evaluar desempeño de socios
+
+Tomar tareas si tiene cuadrilla propia

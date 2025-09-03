@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Usuario - ConstruApp</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+  <!-- Panel completo -->
+  <div id="panel" class="oculto">
+    <div class="sidebar">
+      <div class="avatar">
+        <img id="avatarImg" src="default-avatar.png" alt="Avatar del usuario" />
+        <h2 id="nombreUsuario">Usuario</h2>
+        <div class="rating">★★★★★</div>
+      </div>
+      <ul class="menu">
+        <li><button data-section="tareas">Tareas en curso</button></li>
+        <li><button data-section="calendario">Calendario</button></li>
+        <li><button data-section="oportunidades">Oportunidades</button></li>
+        <li><button data-section="cuadrilla">Mi cuadrilla</button></li>
+        <li><button data-section="ganancias">Ganancias</button></li>   
+        <li><button data-section="billetera">Billetera</button></li>
+        <li><button data-section="notificaciones">Notificaciones</button></li>
+        <li><button data-section="obras">Obras</button></li>
+        <li><button data-section="presupuesto">Presupuesto</button></li>
+        <li><button data-section="cuenta">Cuenta</button></li>
+      </ul>
+    </div>
+
+    
+     
+
+    <div class="main">
+      <nav class="nav conectado">
+        <div class="info-central" id="infoCentral">
+          <div><strong>Tarea:</strong> Revoque</div>
+          <div><strong>Obra:</strong> #238</div>
+          <div><strong>Tiempo:</strong> 3 (10)</div>
+          <div><strong>Acumulado:</strong> $150.000 ($300.000)</div>
+        </div>
+        <div class="botones">
+          <button id="toggleConexion" class="boton-estado">⏺ Conectarse</button>
+          <button id="botonDescanso" class="boton-pausa oculto">⏸ Descanso</button>
+          <button id="logoutBtn" class="boton-cerrar-sesion">Cerrar sesión</button>
+        </div>
+      </nav>
+      
+      <section id="visor-dinamico" class="calendars">
+        <!-- contenido dinámico -->
+      </section>
+
+      <footer>
+        <div class="oportunidades">
+          <h3>Próximas oportunidades</h3>
+          <ul>
+            <li>Obra Nueva en Rosario</li>
+            <li>Terminaciones en Pueblo Esther</li>
+          </ul>
+        </div>
+        <div class="graficas">
+          <h3>Ganancias</h3>
+          <canvas id="graficoGanancias"></canvas>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

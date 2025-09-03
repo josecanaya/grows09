@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro - Plataforma Constructiva</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+      padding: 20px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background: #2e3e52;
+      color: white;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .oculto {
+      display: none;
+    }
+
+    .grupo-extra label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h2>Registro de Usuario</h2>
+
+  <form id="form-registro">
+    <input type="text" id="nombre" placeholder="Nombre completo" required />
+    <input type="text" id="dni" placeholder="DNI" required />
+    <input type="email" id="email" placeholder="Correo electrónico" required />
+    <input type="tel" id="telefono" placeholder="Teléfono" required />
+    <input type="password" id="password" placeholder="Contraseña" required />
+    <input type="password" id="confirmar" placeholder="Confirmar contraseña" required />
+
+    <select id="tipo" required>
+      <option value="">Seleccionar tipo de usuario</option>
+      <option value="cliente">Cliente</option>
+      <option value="socio">Socio</option>
+      <option value="supervisor">Supervisor</option>
+    </select>
+
+    <div class="grupo-extra" id="extras-cliente" class="oculto">
+      <input type="text" id="obra-localidad" placeholder="Localidad de la obra" />
+      <input type="number" id="obra-presupuesto" placeholder="Presupuesto estimado" />
+    </div>
+
+    <div class="grupo-extra" id="extras-socio" class="oculto">
+      <input type="text" id="especialidad" placeholder="Especialidad (ej: albañil, electricista...)" />
+      <input type="text" id="zona" placeholder="Zona de trabajo" />
+      <select id="disponibilidad">
+        <option value="">Disponibilidad</option>
+        <option value="mañana">Mañana</option>
+        <option value="tarde">Tarde</option>
+        <option value="completa">Jornada completa</option>
+      </select>
+    </div>
+
+    <div class="grupo-extra" id="extras-supervisor" class="oculto">
+      <input type="text" id="experiencia" placeholder="Años de experiencia" />
+      <input type="text" id="matricula" placeholder="Matrícula (opcional)" />
+    </div>
+
+    <button type="submit">Registrarse</button>
+    <p id="mensaje"></p>
+  </form>
+
+  <script src="registro.js"></script>
+</body>
+</html>

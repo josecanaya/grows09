@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panel Supervisor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="avatar-container">
+      <img src="avatar.png" alt="Avatar" class="avatar">
+      <span class="username">Supervisor</span>
+    </div>
+  </header>
+
+  <div class="container">
+    <nav class="menu-supervisor">
+      <button data-section="notificaciones">Notificaciones</button>
+      <button data-section="obras">Obras</button>
+      <button data-section="validaciones">Validar tareas</button>
+      <button data-section="billetera">Billetera</button>
+      <button data-section="calendario">Calendario</button>
+      <button data-section="oportunidades">Oportunidades</button>
+      <button data-section="cuentas">Cuentas</button>
+      
+    </nav>
+
+    <main class="contenido" id="visor-dinamico"></main>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Trigal Construcciones</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

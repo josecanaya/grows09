@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - ConstruApp</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background: #f0f0f0;
+    }
+    button {
+      margin: 10px;
+      padding: 15px 40px;
+      font-size: 18px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: background-color 0.3s ease;
+    }
+    .socio {
+      background-color: #4CAF50;
+    }
+    .socio:hover {
+      background-color: #45a049;
+    }
+    .supervisor {
+      background-color: #2196F3;
+    }
+    .supervisor:hover {
+      background-color: #1976d2;
+    }
+    .cliente {
+      background-color: #ff9800;
+    }
+    .cliente:hover {
+      background-color: #e68a00;
+    }
+    .emoji {
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Login - ConstruApp</h1>
+  <p>Elegí tu tipo de usuario para entrar:</p>
+
+  <button class="socio" id="btnSocio">
+    <span class="emoji">👷‍♂️</span> Socio Constructor
+  </button>
+
+  <button class="supervisor" id="btnSupervisor">
+    <span class="emoji">🛠️</span> Supervisor
+  </button>
+
+  <button class="cliente" id="btnCliente">
+    <span class="emoji">🏠</span> Cliente
+  </button>
+
+  <script>
+    const btnSocio = document.getElementById("btnSocio");
+    const btnSupervisor = document.getElementById("btnSupervisor");
+    const btnCliente = document.getElementById("btnCliente");
+
+    btnSocio.addEventListener("click", () => {
+      const usuario = {
+        nombre: "Juan Perez",
+        email: "juan.socio@example.com",
+        foto: "default-avatar.png",
+        rol: "socio"
+      };
+      localStorage.setItem("usuarioActual", JSON.stringify(usuario));
+      localStorage.setItem("conectado", "true");
+      window.location.href = "../socio/panel.html"; // Ajusta según tu estructura
+    });
+
+    btnSupervisor.addEventListener("click", () => {
+      const usuario = {
+        nombre: "Ana Gomez",
+        email: "ana.supervisor@example.com",
+        foto: "default-avatar.png",
+        rol: "supervisor"
+      };
+      localStorage.setItem("usuarioActual", JSON.stringify(usuario));
+      localStorage.setItem("conectado", "true");
+      window.location.href = "../supervisor/panel.html"; // Ajusta según tu estructura
+    });
+
+    btnCliente.addEventListener("click", () => {
+      const usuario = {
+        nombre: "Luis Martínez",
+        email: "luis.cliente@example.com",
+        foto: "default-avatar.png",
+        rol: "cliente"
+      };
+      localStorage.setItem("usuarioActual", JSON.stringify(usuario));
+      localStorage.setItem("conectado", "true");
+      window.location.href = "../cliente/panel.html"; // Ajusta según tu estructura
+    });
+  </script>
+</body>
+</html>

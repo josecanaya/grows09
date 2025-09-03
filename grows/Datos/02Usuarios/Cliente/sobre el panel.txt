@@ -1,0 +1,103 @@
+
+🧩 PANEL DEL CLIENTE — MVP (Arquitectos, técnicos o profesionales)
+🖥 Vista general del panel:
+👷‍♂️ Nombre del cliente (o estudio)
+
+🏗️ Obras activas
+
+✅ Obras finalizadas
+
+➕ Botón: “Agregar nueva obra”
+
+➕ AL HACER CLIC EN “AGREGAR NUEVA OBRA”
+Paso 1: Datos generales de la obra
+Nombre de la obra: ___________
+
+Tipo:
+
+ Obra nueva
+
+ Ampliación / refacción
+
+Ubicación: ___________
+
+Superficie estimada: ___________ m²
+
+Fecha estimada de inicio: ___________
+
+Observaciones: ___________
+
+Paso 2: Definición de tareas
+🔹 Si es obra nueva:
+Se propone construcción por elementos. Cada elemento ya carga un conjunto de tareas asociadas.
+
+Ejemplo:
+¿Qué elementos querés construir?
+
+ Pared interior
+
+ Techo
+
+ Losa
+
+ Baño completo
+
+ Revoques exteriores
+
+ Instalaciones sanitarias
+
+El sistema automáticamente carga:
+
+Para pared interior → cimientos + mampostería + revoque grueso + revoque fino
+
+Para techo → capa aisladora + viguetas + hormigonado + membrana + cielorraso
+
+🔹 Si es ampliación o refacción:
+Se muestra un formulario guiado por tipo de trabajo:
+
+Seleccioná qué tareas querés contratar:
+
+ Demolición parcial
+
+ Revoque fino en 30 m²
+
+ Pintura interior en 2 ambientes
+
+ Instalación eléctrica nueva
+
+ Cambio de piso en baño
+
+ Reparación de cubierta
+
+ Otro: ___________
+
+Paso 3: Confirmar y enviar
+Botón: “Enviar obra para presupuestar tareas”
+
+El sistema:
+
+Calcula tareas unitarias
+
+Asocia tiempos estimados
+
+Calcula precios base
+
+Publica para toma de socios constructores
+
+🎯 Beneficios de esta lógica
+Acción del cliente	Resultado del sistema
+Elige elementos	Se desglosan tareas automáticas
+Elige tareas directas	Se crean tareas individuales
+Define tipo de obra	Activa reglas de carga distintas
+Envía obra	El backend la procesa en la API /api/obras
+
+🛠 ¿Qué habría que preparar?
+Plantillas de elementos → tareas (JSON o SQL)
+
+Formulario de carga con bifurcación por tipo de obra
+
+Lógica backend para desglosar elementos en tareas
+
+Almacenamiento por obra, tarea, estado y usuario
+
+¿Querés que preparemos esto como un README funcional 
